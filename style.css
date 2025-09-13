@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.game-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    color: #4CAF50;
+    margin-bottom: 20px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.speed-control {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.speed-control label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #388E3C;
+}
+
+#speed-slider {
+    width: 80%;
+    max-width: 300px;
+    margin: 0 auto;
+    -webkit-appearance: none;
+    height: 10px;
+    border-radius: 5px;
+    background: #e0e0e0;
+    outline: none;
+}
+
+#speed-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #4CAF50;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#speed-slider::-webkit-slider-thumb:hover {
+    background: #388E3C;
+}
+
+#speed-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #4CAF50;
+    cursor: pointer;
+    transition: background 0.3s;
+    border: none;
+}
+
+#speed-slider::-moz-range-thumb:hover {
+    background: #388E3C;
+}
+
+.game-controls {
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin: 0 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+#game-board {
+    border: 2px solid #4CAF50;
+    background-color: #e8f5e9;
+    display: block;
+    margin: 0 auto 15px;
+    max-width: 100%;
+}
+
+.game-instructions {
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.game-instructions h3 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.game-instructions p {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .game-container {
+        padding: 10px;
+        border-radius: 0;
+    }
+    
+    .game-info {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    button {
+        padding: 6px 12px;
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+}
